@@ -1,5 +1,5 @@
-## [Home]()
-### [Ruby]()
+# [Home]()
+## [Ruby]()
 #### [Program stops executing due to error]()
 * [unexpected end-of-input, expecting keyword_end]()
 * [undefined local variable or method]()
