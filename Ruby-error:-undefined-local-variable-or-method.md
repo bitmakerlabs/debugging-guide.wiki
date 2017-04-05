@@ -13,7 +13,7 @@ When you type a word into ruby, and it's not a [keyword](https://ruby-doc.org/co
 
 ## Step 1: Determine if you made a typo
 
-Double-check your spelling, and remember that variables and methods are case sensitive. Both should always be lowercase.
+Double-check your spelling, and remember that variables and methods should be lowercase.
 
 ## Step 2: Determine if you meant to type a string
 
