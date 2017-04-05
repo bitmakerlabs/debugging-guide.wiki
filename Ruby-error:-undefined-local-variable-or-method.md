@@ -1,4 +1,13 @@
-If you type a word into ruby, and it's not a [keyword](https://ruby-doc.org/core-2.4.1/doc/keywords_rdoc.html) (e.g. `if`, `else`, `def`, `class`, etc.), ruby will first try to treat the word as a variable if it was previously defined, and if not, try to call a method using that word.
+If your error looks like ...
+
+```
+my_program.rb:2:in `display_greeting': 
+undefined local variable or method `name' for main:Object
+(NameError) from my_program.rb:6:in `<main>'
+```
+... then ruby needs a variable or method defined before you can use it.
+
+When you type a word into ruby, and it's not a [keyword](https://ruby-doc.org/core-2.4.1/doc/keywords_rdoc.html) (e.g. `if`, `else`, `def`, `class`, etc.), ruby will first try to treat the word as a variable if it was previously defined, and if not, try to call a method using that word.
 
 # How To Fix
 
