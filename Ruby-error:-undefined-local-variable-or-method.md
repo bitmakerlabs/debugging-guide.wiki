@@ -21,6 +21,3 @@ def my_variable_or_method_name
   # code...
 end
 ```
-
----
-[Back to Start](https://github.com/bitmakerlabs/debugging-guide/blob/master)
