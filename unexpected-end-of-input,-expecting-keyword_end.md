@@ -1,7 +1,8 @@
 If your error looks like ...
 
 ```bash
-my_simple_class.rb:34: syntax error, unexpected end-of-input, expecting keyword_end
+my_simple_class.rb:34: syntax error, 
+unexpected end-of-input, expecting keyword_end
 ```
 
 ... then a syntax block was started, but never ended. 
