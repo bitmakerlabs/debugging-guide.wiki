@@ -33,7 +33,7 @@ Now that you know where the error is happening, if your error is one of the foll
 
 - [unexpected end-of-input, expecting keyword_end](/bitmakerlabs/debugging-guide/wiki/Ruby-error:-unexpected-end-of-input,-expecting-keyword_end)
 - [undefined local variable or method](/bitmakerlabs/debugging-guide/wiki/Ruby-error:-undefined-local-variable-or-method)
-- [undefined method `my\_method\_name' for nil:NilClass](/bitmakerlabs/debugging-guide/wiki/Ruby-error:-undefined-method-for-nil:NilClass)
+- [undefined method for nil:NilClass](/bitmakerlabs/debugging-guide/wiki/Ruby-error:-undefined-method-for-nil:NilClass)
 
 If your error isn't in the above list, proceed to the next step.
 
