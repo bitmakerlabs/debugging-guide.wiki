@@ -1,9 +1,9 @@
 Oh dear, ruby's not cooperating, eh?  Ruby's error messages are pretty good, once you know how to read them.
 
-### _Does your program ..._
+## _Does your program ..._
 
-#### [Stop executing due to an error?](/bitmakerlabs/debugging-guide/wiki/Program-stops-executing-due-to-error)
+### ... [Stop executing due to an error?](/bitmakerlabs/debugging-guide/wiki/Program-stops-executing-due-to-error)
 
 or
 
-#### [Run, but not with the expected result?](/bitmakerlabs/debugging-guide/wiki/Program-runs,-but-with-unexpected-results)
+### ... [Run, but not with the expected result?](/bitmakerlabs/debugging-guide/wiki/Program-runs,-but-with-unexpected-results)
