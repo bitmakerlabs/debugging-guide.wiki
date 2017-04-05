@@ -80,9 +80,9 @@ class Contact
 
 end
 
-Display.new('Sean', '416-555-5555')
-Display.new('Sasha', '416-555-4444')
-Display.display_all
+Contact.new('Sean', '416-555-5555')
+Contact.new('Sasha', '416-555-4444')
+Contact.display_all
 ```
 
 To fix this, I have to change `display_all` into a class method:
