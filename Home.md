@@ -11,7 +11,3 @@ Let's get started ...
 ### Rails (coming soon)
 ### JavaScript (coming soon)
 ### Git (coming soon)
-
----
-
-[![xkcd comic](https://imgs.xkcd.com/comics/wisdom_of_the_ancients.png)](https://xkcd.com/979/)
