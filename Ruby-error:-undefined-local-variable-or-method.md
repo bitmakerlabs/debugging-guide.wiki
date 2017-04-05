@@ -85,7 +85,7 @@ Display.new('Sasha', '416-555-4444')
 Display.display_all
 ```
 
-To fix this, I have to change the way I define `display_all`:
+To fix this, I have to change `display_all` into a class method:
 ```ruby
   def self.display_all
     puts 'Contacts'
