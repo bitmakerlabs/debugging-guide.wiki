@@ -21,7 +21,7 @@ Look at the line numbers the warnings point to. From these, you may be able to f
 
 ## Step 3: Isolate Code Causing Error
 
-If you're not able to figure out where the issue is due to the warnings, try commentings out chunks of code and seeing if you can get your program run. Then uncomment and run your code chunk by chunk until the error returns. Using this method you'll be able to isolate where your `end` is missing.
+If you're not able to figure out where the issue is due to the warnings, try commenting out chunks of code and seeing if you can get your program to run. Then uncomment and run your code chunk by chunk until the error returns. Using this method you'll be able to isolate where your `end` is missing.
 
 # Example
 
