@@ -31,12 +31,13 @@ This message is telling you:
 
 ## Step 2. Decipher the Message
 
-Now that you know where the error is happening, let's look at common error messages:
+Now that you know where the error is happening, if your error is one of the following, you can find further instructions on how to fix this error.
 
 - [syntax error, unexpected end-of-input, expecting keyword_end](errors/unexpected-end.md)
 - [undefined local variable or method (NameError)](errors/undefined-var-or-method.md)
 - [undefined method `my\_method\_name' for nil:NilClass (NoMethodError)](errors/undefined-method-for-nil.md)
 
+If your error isn't in the above list, proceed to the next step.
 
 ## Step 3. Google the error
 
