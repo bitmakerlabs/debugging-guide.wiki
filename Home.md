@@ -12,4 +12,8 @@ Let's get started ...
 ### JavaScript (coming soon)
 ### Git (coming soon)
 
+
+***
+
+
 ![xkcd comic](https://imgs.xkcd.com/comics/wisdom_of_the_ancients.png)
