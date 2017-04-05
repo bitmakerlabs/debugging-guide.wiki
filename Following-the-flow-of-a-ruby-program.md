@@ -8,7 +8,7 @@ When following the flow of your program, think about:
 
 Try to understand each line of what your program is doing. If there's something you don't quite understand, try looking it up or calling over an instructor to explain.
 
-#### Example
+## Example
 
 Given the following program, think about what's happening here:
 
