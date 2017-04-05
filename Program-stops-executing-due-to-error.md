@@ -64,4 +64,4 @@ It would likely lead me to a stackoverflow post. Skip the **Question** part of t
 
 If you understand the answer completely and you fix the your issue, then great, time to move on to your next bug!
 
-However, if you don't understand the answer, but it does end up fixing your issue, the next step is to look up what the answer is saying in the ruby documentation and try to understand what is all means for next time.
+However, if you don't understand the answer, but it does end up fixing your issue, the next step is to look up what the answer is saying in the [ruby documentation](http://ruby-doc.org/) and try to understand what is all means for next time.
