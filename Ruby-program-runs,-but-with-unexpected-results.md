@@ -1,4 +1,4 @@
-Keep in mind that a program is a series of steps that continually transforms state. When you encounter unexpectd results, it means that the program at some point is transforming the current state in a way that you do not fully understand.
+In a way, a program is simply a series of steps that continually transforms state. When you encounter unexpected results, it means that the program at some point is transforming the current state in a way that you do not fully understand.
 
 Use the following techniques to try to solve the issue:
 
