@@ -1,4 +1,4 @@
-Follow the flow of your program. Think about:
+When following the flow of your program, think about:
 
 - What happens first?
 - What happens when a method is called?
