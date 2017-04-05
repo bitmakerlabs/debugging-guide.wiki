@@ -1,9 +1,5 @@
 If your program stops executing due to an error, you're in luck! When your program raises an error, there's a good chance the error is telling you what the issue is and where the offending line. Though I admit, it can sometimes it can be difficult to decipher the message.
 
-1. Figure out what line in what file the error is happening
-- Decipher the message
-
-
 ## Step 1. Figure out what line in what file the error is happening
 
 Let's look at a generic message:
