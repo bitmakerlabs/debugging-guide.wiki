@@ -12,4 +12,4 @@ Use the following techniques to try to solve the issue:
 - try working out the issue inside of a REPL (`irb` or `pry`)
 - use `inspect` to look inside of an object
 - use `raise` to cause a runtime error
-- try to reproduce what you're doing in the simplest way possible, and then get it working in that way first
+- try to reproduce what you're trying to achieve in the simplest way possible, and when you have that working, incorporate it into you bigger project
