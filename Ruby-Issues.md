@@ -8,4 +8,6 @@ or
 
 ### ... [run, but not with the expected result?](/bitmakerlabs/debugging-guide/wiki/Ruby-program-runs,-but-with-unexpected-results)
 
+---
+
 [![xkcd comic](https://imgs.xkcd.com/comics/wisdom_of_the_ancients.png)](https://xkcd.com/979/)
