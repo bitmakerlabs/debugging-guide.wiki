@@ -1,4 +1,4 @@
-If you type a word into ruby, and it's not a keyword (e.g. `if`, `else`, `def`, `class`, etc.), ruby will first try to treat the word as a variable if it was previously defined, and if not, try to call a method using that word.
+If you type a word into ruby, and it's not a [keyword](https://ruby-doc.org/core-2.4.1/doc/keywords_rdoc.html) (e.g. `if`, `else`, `def`, `class`, etc.), ruby will first try to treat the word as a variable if it was previously defined, and if not, try to call a method using that word.
 
 ## Example
 
