@@ -1,10 +1,12 @@
+# If your program stops executing due to an error:
+
 You're in luck! When your program raises an error, there's a good chance the error is telling you what the issue is (though sometimes it can be difficult to decipher the message).
 
 1. Figure out what line in what file the error is happening
 - Decipher the message
 
 
-### Step 1. Figure out what line in what file the error is happening
+## Step 1. Figure out what line in what file the error is happening
 
 Let's look at a generic message:
 
@@ -26,7 +28,7 @@ This message is telling you:
     - line 10 called `my_method_3` on line 20
 - the error is happening on line 30
 
-### Step 2. Decipher the Message
+## Step 2. Decipher the Message
 
 Now that you know where the error is happening, let's look at common error messages:
 
@@ -35,7 +37,7 @@ Now that you know where the error is happening, let's look at common error messa
 - [undefined method `my\_method\_name' for nil:NilClass (NoMethodError)](errors/undefined-method-for-nil.md)
 
 
-### Step 3. Google the error
+## Step 3. Google the error
 
 Put the error into google, and try to remove any context specific information from the error.
 
