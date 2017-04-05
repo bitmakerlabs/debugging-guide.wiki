@@ -11,7 +11,8 @@ You're in luck! When your program raises an error, there's a good chance the err
 Let's look at a generic message:
 
 ```bash
-/path/to/my_program.rb:30:in `my_method_3': <error message> for #<MyProgram:0x007fd229275440> (ErrorClass)
+/path/to/my_program.rb:30:in `my_method_3': <error message> 
+   for #<MyProgram:0x007fd229275440> (ErrorClass)
    from my_program.rb:10:in `my_method_2'
 	from my_program.rb:3:in `new'
 	from my_program.rb:60:in `<main>
