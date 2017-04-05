@@ -60,7 +60,7 @@ Thus I would be left with:
 
 and I'd google just that.
 
-It would likely lead me to a stackoverflow post. Skip the **Question** part of the stackoverflow post and go directly to the answers. Look at the number one and number two answers (as occassionally the number one is marked correct, even though the number two answer is better).
+It would likely lead me to a stackoverflow post. Skip the **Question** part of the stackoverflow post and go directly to the answers -- that's where the juice is. Look at the number one and number two answers (as occassionally the number one is marked correct, even though the number two answer is better).
 
 If you understand the answer completely and you fix the your issue, then great, time to move on to your next bug!
 
