@@ -4,5 +4,5 @@
 * [unexpected end-of-input, expecting keyword_end]()
 * [undefined local variable or method](/bitmakerlabs/debugging-guide/wiki/undefined-local-variable-or-method)
 * [undefined method for nil:NilClass](/bitmakerlabs/debugging-guide/wiki/undefined-method-for-nil:NilClass)
-#### [Ruby-program runs, but with unexpected results](/bitmakerlabs/debugging-guide/wiki/Program-runs,-but-with-unexpected-results)
+#### [Program runs, but with unexpected results](/bitmakerlabs/debugging-guide/wiki/Ruby-program-runs,-but-with-unexpected-results)
 * [Follow the flow](/bitmakerlabs/debugging-guide/wiki/Follow-the-flow)
