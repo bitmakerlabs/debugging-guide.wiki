@@ -7,8 +7,3 @@
 or
 
 #### [Run, but not with the expected result?](run)
-
----
-[Back to Previous Page](..)
-
-[Back to Start](https://github.com/bitmakerlabs/debugging-guide/blob/master)
