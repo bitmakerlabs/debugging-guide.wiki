@@ -2,7 +2,7 @@ When following the flow of your program, think about:
 
 - What happens first?
 - What happens when a method is called?
-- When the method is finished?
+- Where does execution return to when a method is finished?
 - What variables are being set?
 - What variables are changing in value?
 
