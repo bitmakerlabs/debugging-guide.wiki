@@ -4,7 +4,7 @@ Ah, so you've got yourself a bug, issue, or general problem on your hands. Well,
 
 Let's get started ...
 
-### What kind of issue do you have?
+### _What kind of issue do you have?_
 
 - CSS / HTML (coming soon)
 - [Ruby](/bitmakerlabs/debugging-guide/wiki/Ruby-Issues)
