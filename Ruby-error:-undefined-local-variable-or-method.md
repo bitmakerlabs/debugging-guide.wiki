@@ -2,7 +2,11 @@ If you type a word into ruby, and it's not a [keyword](https://ruby-doc.org/core
 
 # How To Fix
 
-## Step 1: Determine if you meant to type a string
+## Step 1: Determine if you made a typo
+
+Double-check your spelling, and remember that variables and methods are case sensitive. Both should always be lowercase.
+
+## Step 2: Determine if you meant to type a string
 
 Ruby treats text between single or double-quotes as strings. Did you forget to put the text between quotes and now ruby thinks it's a variable or method?
 
@@ -18,27 +22,77 @@ Ruby would think that sean is a method or variable. What I really need is quotes
 name = 'sean'
 ```
 
+## Step 3: Determine if your variable has scope
 
+Ruby is only aware of local variables in the methods they are defined.
 
-
-# Example
-
-```bash
-/path/to/my_program.rb:30:in `my_method':
-undefined local variable or method `my_variable_or_method_name'
-for #<MyProgram:0x007fd229275440> (NameError)
-```
-
-It expected that this code existed in the same method before it got to the error:
+For example, if I have the following code:
 
 ```ruby
-my_variable_or_method_name = "my variable value"`
-```
-
-or that the method was defined in the same class:
-
-```ruby
-def my_variable_or_method_name
-  # code...
+def display_greeting
+  puts "Hello #{name}"
 end
+
+name = 'Sean'
+display_greeting
+```
+
+Ruby would raise an error as `name` does not carry over into the `display_greeting` method.
+
+One way to solve this is to pass the `name` variable as an argument into the method:
+
+```ruby
+def display_greeting(name)
+  puts "Hello #{name}"
+end
+
+seany = 'Sean'
+display_greeting(seany)
+```
+
+## Step 4: Determine if your method is a class or an instance method
+
+Class methods begin with `self.` and instance methods do not.
+
+For example, I'd like to display all my contacts nicely in a nicely formatted way, but here, I haven't properly defined `display_all` as a class method:
+
+```ruby
+class Contact
+
+  @@all = []
+
+  attr_accessor :name, :phone
+
+  def initialize(name, phone)
+    @name = name
+    @phone = phone
+    @@all << self
+  end
+
+  def display_all
+    puts 'Contacts'
+    puts '--------'
+    @@all.each do |contact|
+      puts "Name: #{contact.name}"
+      puts "Phone: #{contact.phone}"
+    end
+  end
+
+end
+
+Display.new('Sean', '416-555-5555')
+Display.new('Sasha', '416-555-4444')
+Display.display_all
+```
+
+To fix this, I have to change the way I define `display_all`:
+```ruby
+  def self.display_all
+    puts 'Contacts'
+    puts '--------'
+    @@all.each do |contact|
+      puts "Name: #{contact.name}"
+      puts "Phone: #{contact.phone}"
+    end
+  end
 ```
