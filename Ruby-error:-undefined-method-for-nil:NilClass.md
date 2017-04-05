@@ -6,13 +6,15 @@ undefined method `my_method_name' for nil:NilClass (NoMethodError)
 
 ... this means that you're calling a method on an object that has not been defined properly.
 
-## Example #1: undefined method `my\_method\_name'
+# How To Fix
 
-Here we're searching for a contact by an id number that does not exist:
+## Step 1: Check return value of method you're is what you expect
+
+Check to see what the return value of the method you're calling is. Is the return value the object you expect? You may need to handle a situation where you receive an `false` or `nil` value back.
+
+For example, here we're searching for a contact by an id number that does not exist:
 
 ```ruby
-# my_program
-
 class Contact
 
   def self.find(id)
@@ -38,7 +40,7 @@ We expected contact to be defined, but as the contact wasn't found, we couldn't 
 To fix this error, we could adjust our program like so:
 
 ```ruby
-contact = Contact(99)
+contact = Contact.find(99)
 if contact
   puts contact.full_name
 else
@@ -46,9 +48,11 @@ else
 end
 ```
 
-## Example #2: undefined method `-'
+## Step 2: Define instance variables before using them
 
-Here we're trying to determine someones age by the current year and the year they were born:
+Unlike local variables, which when undefined, raise an `undefined local variable` error, instance variables start out as a NilClass, and you won't receive a helpful `undefined variable` style message. Instead, you'll only learn about the issue when you try to call a method on them.
+
+For example, here we're trying to determine someones age by the current year and the year they were born:
 
 ```ruby
 # age.rb
@@ -63,7 +67,7 @@ Our error:
 age.rb:2:in `<main>': undefined method `-' for nil:NilClass (NoMethodError)
 ```
 
-`@current_year` was never defined, and as `@current_year` begins with an `@`, it is treated as an instance variable. Undefined instance variables are set to a `NilClass` instance. Ruby was expecting that `NilClass` had a method called `-` (the subtraction symbol). In other words, the ruby interpreted expected this:
+`@current_year` was never defined, and as `@current_year` begins with an `@`, it is treated as an instance variable. Ruby was expecting that `NilClass` had a method called `-` (the subtraction symbol). In other words, the ruby interpreter expected this:
 
 ```ruby
  class NilClass
@@ -75,10 +79,9 @@ end
 @year_born = 1973
 age = @current_year - @year_born
 puts age
-
 ```
 
-Of course, we wouldn't add this method to NilClass in this way.
+Of course, we wouldn't add a method like this to NilClass in this way.
 
 What we need to do is define `@current_year` first:
 
@@ -87,5 +90,4 @@ What we need to do is define `@current_year` first:
 @year_born = 1973
 age = @current_year - @year_born
 puts age
-
 ```
