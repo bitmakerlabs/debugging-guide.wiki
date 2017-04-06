@@ -35,7 +35,7 @@ Now that you know where the error is happening, if your error is one of the foll
 - [undefined local variable or method](/bitmakerlabs/debugging-guide/wiki/Ruby-error:-undefined-local-variable-or-method)
 - [undefined method for nil:NilClass](/bitmakerlabs/debugging-guide/wiki/Ruby-error:-undefined-method-for-nil:NilClass)
 
-If your error isn't in the above list, proceed to the next step.
+If your error isn't in the above list and you'd like more practice reading error messages, try this bonus-assignment [Reading error messages](/bitmakerlabs/error-messages), otherwise, proceed to the next step.
 
 ## Step 3. Google the error
 
