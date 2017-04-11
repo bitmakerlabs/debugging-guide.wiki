@@ -9,3 +9,4 @@ When a rails ruby script stops executing, rails will serve up a web page with de
 - [Unknown action]()
 - [ActionController::UnknownFormat: missing a template]()
 - [NoMethodError: undefined method `<method_name>' for nil:NilClass]()
+- [NameError: uninitialized constant]()
