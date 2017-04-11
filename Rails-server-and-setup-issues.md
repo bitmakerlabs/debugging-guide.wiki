@@ -44,7 +44,7 @@ $ bundle install
 
 ### Problem
 
-```ruby
+```
 Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
 ...(error messages)...
 An error occurred while installing json (1.8.3), and Bundler cannot continue.
@@ -57,7 +57,7 @@ Try using a ruby 2.3.X version.
 
 First check to see if you have a 2.3.X version installed:
 
-```ruby
+```
 rbenv versions
 ```
 
