@@ -112,3 +112,18 @@ products GET    /products(.:format)          products#index
   Prefix Verb   URI Pattern                  Controller#Action
  product GET    /products/:id(.:format)      products#show
 ```
+
+## Step 4. Match the route with the appropriate controller and action
+
+Now that you know the route, look at the `Controller#Action` column to see what controller and what method is being invoked. 
+
+For example, if you identified the following route as matching:
+
+```
+  Prefix Verb   URI Pattern                  Controller#Action
+products GET    /products(.:format)          products#index
+```
+
+Then you would open the `ProductsController` and go to `def index`.
+
+
