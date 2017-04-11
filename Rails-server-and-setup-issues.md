@@ -1,6 +1,6 @@
 If your application doesn't start when you type `rails server` on your command line, check the message and following the appropriate guide.
 
-### Problem
+## Problem
 
 You see:
 
@@ -17,7 +17,7 @@ Options:
 
 You are not in the app folder. Change into the app folder and try again.
 
-### Problem
+## Problem
 
 ```
 cannot load such file -- bundler/setup (LoadError)
@@ -29,7 +29,7 @@ cannot load such file -- bundler/setup (LoadError)
 $ gem install bundler
 ```
 
-### Problem
+## Problem
 
 ```
 Could not find <gem name> in any of the sources
@@ -42,7 +42,7 @@ Run `bundle install` to install missing gems.
 $ bundle install
 ```
 
-### Problem
+## Problem
 
 ```
 Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
