@@ -8,15 +8,15 @@ or
 
 ### _If this seems like an error specific to Rails ..._
 
-#### then does your program ...
+#### then ...
 
-#### ... [not start with `rails server`?](Rails-server-does-not-start)
-
-or
-
-#### ... [stop executing due to an error?](Rails-program-stops-executing-due-to-error)
+#### ... [are you not even able to get to the point where `rails server` runs?](Rails-server-does-not-start)
 
 or
 
-#### ... [run with unexpected results?](Rails-program-runs-with-unexpected-results)
+#### ... [does your program stop executing due to an error?](Rails-program-stops-executing-due-to-error)
+
+or
+
+#### ... [does your program run with unexpected results?](Rails-program-runs-with-unexpected-results)
 
