@@ -8,4 +8,4 @@ When a rails ruby script stops executing, rails will serve up a web page with de
 - [Routing Error: uninitialized constant]()
 - [Unknown action]()
 - [ActionController::UnknownFormat: missing a template]()
-
+- [NoMethodError]()
