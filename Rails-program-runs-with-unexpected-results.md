@@ -126,4 +126,63 @@ products GET    /products(.:format)          products#index
 
 Then you would open the `ProductsController` and go to `def index`.
 
+## Step 5. Follow the flow of the method
+
+Starting the top of your method, try to understand each line of code. If another method is called, follow the flow to that method and then back to the next line of this method.
+
+Unless a `render` or `redirect` is explicitly called, the controller will attempt to render a template based on the Controller and Method name.
+
+### Example
+
+A typical method for deleting a record:
+
+```ruby
+def destroy
+  @product = Product.find(params[:id])
+  @product.destroy!
+  flash[:notice] = 'Product successfully deleted.'
+  redirect_to products_url
+end
+```
+
+Let's break this down:
+
+```ruby
+  @product = Product.find(params[:id])
+```
+
+- an instance variable @product is created
+- the method `find` is called on the `Product` class
+- the `params` hash is accessed with `:id` as the key
+- the `params[:id]` returns a value (whatever `:id` was set to in the path)
+- the value returned from `params[:id]` is passed as an argument to the `find` method
+- the `find` methods executes SQL to find a record
+- the `find` method creates an instance of `Product`, and populates it with the data retrieved from the SQL statement
+- the instance of `Product` is assigned to be the value of `@product`
+
+
+```ruby
+  @product.destroy!
+```
+
+- the `destroy!` method is called on @product, which is an instance of `Product`
+- an SQL statement to delete the record is sent to the database
+
+
+```ruby
+  flash[:notice] = 'Product successfully deleted.'
+```
+
+- the `flash` hash key `:notice` is set to the value 'Product successfully deleted.'
+
+```ruby
+  redirect_to products_url
+```
+
+- the `redirect_to` method is called
+- the `products_url` method is called
+- the `products_url` method returns the value `http://localhost:3000/products`
+- the value `http://localhost:3000/products` is passed as an argument to the method `redirect_to`
+- the `redirect_to` method redirects the browser to the page ``http://localhost:3000/products`
+
 
