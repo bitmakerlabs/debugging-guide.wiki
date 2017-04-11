@@ -13,7 +13,7 @@
 
 #### [Program stops executing due to error](Ruby-program-stops-executing-due-to-error)
 * [Follow the flow](Following-the-flow-of-a-ruby-program)
-* [undefined method for nil:NilClass](Ruby-error:-undefined-method-for-nil:NilClass)
+* [undefined local variable or method](Ruby-error:-undefined-local-variable-or-method)
 
 #### [Program runs with unexpected results](Ruby-program-runs-with-unexpected-results)
 * [Follow the flow](Following-the-flow-of-a-ruby-program)
