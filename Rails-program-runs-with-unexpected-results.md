@@ -1,6 +1,6 @@
 When it comes to Rails, try to follow the flow of your program. 
 
-__Most http requests follow this flow:__
+#### Most http requests follow this flow:
 
 1. The browser sends the request to the server (if you're issue is happening while developing, then the browser is likely sending the request to IP Address 127.0.0.1 (localhost), TCP Port 3000.
 
@@ -77,4 +77,24 @@ edit_product GET    /products/:id/edit(.:format) products#edit
              PUT    /products/:id(.:format)      products#update
              DELETE /products/:id(.:format)      products#destroy
 ```
+
+Match the **HTTP Request Method** you obtained in the previous step with the **VERB** column.
+
+Match the **PATH** you obtained in the previous step with the **URI Pattern** column:
+
+When matching against a URI Pattern, break the Pattern into segments, with each segment being in between two slashes. For example:
+
+`/products/new` - `products` is one segment, `new` is another segment.
+
+Figure out if each segment is a static or dynamic segment:
+
+- static segments do not begin with a `:` (colon)
+- dynamic segments begin with a `:` (colon)
+
+Match each segment with the PATH:
+- static segments need to match exactly
+- dynamic segments are wildcards, and can match against anything
+
+
+
 
