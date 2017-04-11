@@ -190,3 +190,7 @@ Let's break this down. First:
 - the `redirect_to` method redirects the browser to the page `http://localhost:3000/products`
 
 ... and then you need to follow the flow of the new request to `http://localhost:3000/products`.
+
+## Step 6
+
+If you still haven't found your issue, could you try some of the tips on [Ruby program runs with unexpected results]
