@@ -1,4 +1,4 @@
-When a rails ruby script stops executing, rails will serve up a webpage with details on what caused the error.
+When a rails ruby script stops executing, rails will serve up a web page with details on what caused the error.
 
 # How To Fix
 
