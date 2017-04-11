@@ -13,7 +13,7 @@
 
 ## [Rails Issues](Rails-Issues)
 
-#### [Server and setup issues](Rails-server-and-setup-issues)
+#### [Serve setup and starting issues](Rails-server-setup-and-starting-issues)
 
 #### [Program stops executing due to error](Rails-program-stops-executing-due-to-error)
 
