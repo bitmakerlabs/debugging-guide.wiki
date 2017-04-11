@@ -145,7 +145,7 @@ def destroy
 end
 ```
 
-Let's break this down:
+Let's break this down. First:
 
 ```ruby
   @product = Product.find(params[:id])
@@ -160,6 +160,7 @@ Let's break this down:
 - the `find` method creates an instance of `Product`, and populates it with the data retrieved from the SQL statement
 - the instance of `Product` is assigned to be the value of `@product`
 
+... then:
 
 ```ruby
   @product.destroy!
@@ -168,6 +169,7 @@ Let's break this down:
 - the `destroy!` method is called on @product, which is an instance of `Product`
 - an SQL statement to delete the record is sent to the database
 
+... then:
 
 ```ruby
   flash[:notice] = 'Product successfully deleted.'
@@ -179,10 +181,12 @@ Let's break this down:
   redirect_to products_url
 ```
 
+... then:
+
 - the `redirect_to` method is called
 - the `products_url` method is called
 - the `products_url` method returns the value `http://localhost:3000/products`
 - the value `http://localhost:3000/products` is passed as an argument to the method `redirect_to`
-- the `redirect_to` method redirects the browser to the page ``http://localhost:3000/products`
+- the `redirect_to` method redirects the browser to the page `http://localhost:3000/products`
 
-
+... and then you need to follow the flow of the new request `http://localhost:3000/products`.
