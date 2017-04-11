@@ -189,4 +189,4 @@ Let's break this down. First:
 - the value `http://localhost:3000/products` is passed as an argument to the method `redirect_to`
 - the `redirect_to` method redirects the browser to the page `http://localhost:3000/products`
 
-... and then you need to follow the flow of the new request `http://localhost:3000/products`.
+... and then you need to follow the flow of the new request to `http://localhost:3000/products`.
