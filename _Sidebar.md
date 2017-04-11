@@ -8,6 +8,9 @@
 * [undefined local variable or method](Ruby-error:-undefined-local-variable-or-method)
 * [undefined method for nil:NilClass](Ruby-error:-undefined-method-for-nil:NilClass)
 
+#### Test
+* [undefined method for nil:NilClass](Ruby-error:-undefined-method-for-nil:NilClass)
+
 #### [Program runs with unexpected results](Ruby-program-runs-with-unexpected-results)
 * [Follow the flow](Following-the-flow-of-a-ruby-program)
 
