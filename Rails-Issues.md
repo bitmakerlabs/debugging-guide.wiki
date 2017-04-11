@@ -10,6 +10,10 @@ or
 
 #### then does your program ...
 
+#### ... [not start with `rails server`?](Rails-server-does-not-start)
+
+or
+
 #### ... [stop executing due to an error?](Rails-program-stops-executing-due-to-error)
 
 or
