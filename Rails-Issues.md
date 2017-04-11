@@ -10,7 +10,7 @@ or
 
 #### then ...
 
-#### ... [are you not even able to get to the point where `rails server` runs?](Rails-server-does-not-start)
+#### ... [are you not even able to get to the point where `rails server` runs?](Rails-server-and-setup-issues)
 
 or
 
