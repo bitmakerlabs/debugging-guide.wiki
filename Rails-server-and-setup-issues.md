@@ -31,8 +31,7 @@ cannot load such file -- bundler/setup (LoadError)
 $ gem install bundler
 ```
 
-## Problem: Run `bundle install`
-
+## Problem: missing gems
 If you see:
 
 ```
