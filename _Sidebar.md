@@ -4,16 +4,9 @@
 
 #### [Program stops executing due to error](Ruby-program-stops-executing-due-to-error)
 
-* [unexpected end-of-input, expecting keyword_end](/Ruby-error:--unexpected-end-of-input-expecting-keyword_end)
-* [undefined local variable or method](Ruby-error:-undefined-local-variable-or-method)
-* [undefined method for nil:NilClass](Ruby-error:-undefined-method-for-nil:NilClass)
-
-#### Test
-* [undefined method for nil:NilClass](Ruby-error:-undefined-method-for-nil:NilClass)
-
-#### [Program stops executing due to error](Ruby-program-stops-executing-due-to-error)
-* [Follow the flow](Following-the-flow-of-a-ruby-program)
-* [unexpected end-of-input expecting keyword_end](Ruby-error-undefined-method-for-NilClass)
+* [unexpected end-of-input, expecting keyword_end](/bitmakerlabs/debugging-guide/wiki/Ruby-error:--unexpected-end-of-input-expecting-keyword_end)
+* [undefined local variable or method](/bitmakerlabs/debugging-guide/wiki/Ruby-error:-undefined-local-variable-or-method)
+* [undefined method for nil:NilClass](/bitmakerlabs/debugging-guide/wiki/Ruby-error:-undefined-method-for-nil:NilClass)
 
 #### [Program runs with unexpected results](Ruby-program-runs-with-unexpected-results)
 * [Follow the flow](Following-the-flow-of-a-ruby-program)
