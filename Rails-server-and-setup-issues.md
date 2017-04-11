@@ -2,7 +2,7 @@ If your application doesn't start when you type `rails server` on your command l
 
 ## Problem: Not in proper folder
 
-You see:
+If you see:
 
 ```
 Usage:
@@ -13,36 +13,40 @@ Options:
 
 ```
 
-#### Solution
+#### Solution: change into app folder
 
 You are not in the app folder. Change into the app folder and try again.
 
 ## Problem: `cannot load such file`
 
+If you see:
+
 ```
 cannot load such file -- bundler/setup (LoadError)
 ```
 
-#### Solution
+#### Solution: install bundler
 
 ```
 $ gem install bundler
 ```
 
-## Problem
+## Problem: Run `bundle install`
+
+If you see:
 
 ```
 Could not find <gem name> in any of the sources
 Run `bundle install` to install missing gems.
 ```
 
-#### Solution
+#### Solution: install necessary gems
 
 ```
 $ bundle install
 ```
 
-## Problem
+## Problem: `An error occured while installing json`
 
 ```
 Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
@@ -51,7 +55,7 @@ An error occurred while installing json (1.8.3), and Bundler cannot continue.
 Make sure that `gem install json -v '1.8.3'` succeeds before bundling.
 ```
 
-#### Solution
+#### Solution: Switch to a ruby 2.3 version
 
 Try using a ruby 2.3.X version.
 
