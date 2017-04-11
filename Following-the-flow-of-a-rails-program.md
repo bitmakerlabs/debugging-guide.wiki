@@ -193,4 +193,4 @@ Let's break this down. First:
 
 ## Step 6
 
-If you still haven't found your issue, try techniques listed on [Ruby program runs with unexpected results](Ruby-program-runs-with-unexpected-results)
+If you still haven't found the solution to your issue, try the other techniques listed on [Rails program runs with unexpected results](Rails-program-runs-with-unexpected-results) page
