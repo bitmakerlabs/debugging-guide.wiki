@@ -28,15 +28,15 @@ __Most http requests follow this flow:__
 
 **PUT & PATCH** - if a form submit button was clicked to **update** an existing record
 
-**DELETE** - if a link with the `method` set to `delete`
+**DELETE** - if a link with the `method` set to `delete` was clicked
 
-## Identify the **path** of the **HTTP request:
+## Step 2. Identify the `path` of the HTTP request:
 
-### Take a look at the URL being sent. 
+### Take a look at the URL being sent:
 
 For GET requests: the URL will be in the browser's location bar.
 
-For POST / PUT / PATCH requests: you can see the URL by using debugging tools to inspect the `<form>` tag. Within the `<form>` form tag is an `action` attribute. This will be set to the URL or PATH.
+For POST, PUT and PATCH requests: you can see the URL by using debugging tools to inspect the `<form>` tag. Within the `<form>` form tag is an `action` attribute. This will be set to the URL or PATH.
 
 For DELETE requests, inspect the delete link using debugging tools and look at the `href` attribute.
 
@@ -45,20 +45,18 @@ A URL is made up of several parts:
 - *Protocol*: `http` or `https`
 - *Hostname*: `localhost`
 - *Port number*: `80` or `3000` (sometimes this isn't visible)
-- *Path*: the segment between the Hostname/Post Number up until either the end of the URL, or until the first `?` (whatever comes first)
+- *Path*: the segment between the Hostname/Post Number up until either the end of the URL, or until the first `?`, whichever comes first. Note the the path can also be empty if nothing follows the Hostname/Post Number
 - *Parameters*: everything that follows the `?` (not necessarily present)
 
+#### e.g.
 
+- `http://localhost:3000/products/new` - the path is `products/new`
+- `http://localhost:3000/` - the path is empty
+- `http://localhost:3000/search?q=my+search+terms` - the path is `search` 
 
-The segment that follows the hostname at the 2nd half of the URL. That is the path
+## Step 3. Match the http request method and path with the route
 
-
-
-
-- What is the URL?
-- What type of request (get, post, etc)?
-
-Armed with this information, take a look at your routes using:
+Take a look at your routes using:
 
 ```
 rails routes
@@ -68,4 +66,15 @@ on the command line.
 
 You should see something like this:
 
-TODO
+```
+         Prefix Verb   URI Pattern                   Controller#Action
+productss_index GET    /productss(.:format)          productss#index
+                POST   /productss(.:format)          productss#create
+  new_productss GET    /productss/new(.:format)      productss#new
+ edit_productss GET    /productss/:id/edit(.:format) productss#edit
+      productss GET    /productss/:id(.:format)      productss#show
+                PATCH  /productss/:id(.:format)      productss#update
+                PUT    /productss/:id(.:format)      productss#update
+                DELETE /productss/:id(.:format)      productss#destroy
+```
+
