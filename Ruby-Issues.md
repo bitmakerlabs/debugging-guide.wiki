@@ -6,4 +6,4 @@ Oh dear, ruby's not cooperating, eh?  Ruby's error messages are pretty good, onc
 
 or
 
-### ... [run, but not with the expected result?](/bitmakerlabs/debugging-guide/wiki/Ruby-program-runs,-but-with-unexpected-results)
+### ... [run with unexpected results?](/bitmakerlabs/debugging-guide/wiki/Ruby-program-runs-with-unexpected-results)
