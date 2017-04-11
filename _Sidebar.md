@@ -11,7 +11,7 @@
 #### Test
 * [undefined method for nil:NilClass](Ruby-error:-undefined-method-for-nil:NilClass)
 
-#### [Program stops executing due to error](Ruby-program-runs-with-unexpected-results)
+#### [Program stops executing due to error](Ruby-program-stops-executing-due-to-error)
 * [Follow the flow](Following-the-flow-of-a-ruby-program)
 
 #### [Program runs with unexpected results](Ruby-program-runs-with-unexpected-results)
