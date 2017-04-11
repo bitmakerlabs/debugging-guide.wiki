@@ -14,6 +14,9 @@
 #### [Program runs with unexpected results](Ruby-program-runs-with-unexpected-results)
 * [Follow the flow](Following-the-flow-of-a-ruby-program)
 
+#### [Program runs with unexpected results](Ruby-program-runs-with-unexpected-results)
+* [Follow the flow](Following-the-flow-of-a-ruby-program)
+
 ## [Rails Issues](Rails-Issues)
 
 #### [Server and setup issues](Rails-server-and-setup-issues)
