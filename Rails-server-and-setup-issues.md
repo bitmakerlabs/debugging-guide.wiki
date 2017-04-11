@@ -2,7 +2,7 @@ If your application doesn't start when you type `rails server` on your command l
 
 ## Problem: Not in proper folder
 
-If you see:
+If you see ...
 
 ```
 Usage:
@@ -13,19 +13,18 @@ Options:
 
 ```
 
-#### Solution: change into app folder
+.. then try changing into app folder.
 
-You are not in the app folder. Change into the app folder and try again.
 
 ## Problem: missing bundler
 
-If you see:
+If you see ...
 
 ```
 cannot load such file -- bundler/setup (LoadError)
 ```
 
-#### Solution: install bundler
+... then try installing bundler ...
 
 ```
 $ gem install bundler
