@@ -2,6 +2,8 @@ If your application doesn't start when you type `rails server` on your command l
 
 ### Problem
 
+You see:
+
 ```
 Usage:
   rails new APP_PATH [options]
