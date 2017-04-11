@@ -97,7 +97,7 @@ Match each segment with the PATH:
 
 _note: you can ignore the `(.:format)` portion of the URI Pattern for regular web page requests._
 
-e.g.
+##### Example 1
 
 ```
 http://localhost:3000/products
@@ -108,3 +108,13 @@ matches
 products GET    /products(.:format)          products#index
 ```
 
+##### Example 2
+
+```
+http://localhost:3000/products/99
+```
+matches
+```
+  Prefix Verb   URI Pattern                  Controller#Action
+ product GET    /products/:id(.:format)      products#show
+```
