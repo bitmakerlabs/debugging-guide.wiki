@@ -193,4 +193,4 @@ Let's break this down. First:
 
 ## Step 6
 
-If you still haven't found your issue, could you try some of the tips on [Ruby program runs with unexpected results](Ruby-program-runs-with-unexpected-results)
+If you still haven't found your issue, try techniques listed on [Ruby program runs with unexpected results](Ruby-program-runs-with-unexpected-results)
