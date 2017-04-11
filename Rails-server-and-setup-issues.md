@@ -1,6 +1,6 @@
 If your application doesn't start when you type `rails server` on your command line, check the message and following the appropriate guide.
 
-## Problem
+## Problem: Not in proper folder
 
 You see:
 
@@ -17,7 +17,7 @@ Options:
 
 You are not in the app folder. Change into the app folder and try again.
 
-## Problem
+## Problem: `cannot load such file`
 
 ```
 cannot load such file -- bundler/setup (LoadError)
