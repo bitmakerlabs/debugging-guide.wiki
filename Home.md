@@ -8,6 +8,6 @@ Let's got started ...
 
 ### CSS / HTML (coming soon)
 ### [Ruby](Ruby-Issues)
-### Rails (coming soon)
+### [Rails](Rails-Issues)
 ### JavaScript (coming soon)
 ### Git (coming soon)
