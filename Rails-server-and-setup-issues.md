@@ -24,6 +24,16 @@ If you see:
 cannot load such file -- bundler/setup (LoadError)
 ```
 
+or
+
+```                                                                                                                                                              
+rbenv: bundle: command not found
+
+The `bundle' command exists in these Ruby versions:
+  2.3.1
+  2.4.0
+```
+
 ... then try installing bundler:
 
 ```
