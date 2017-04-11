@@ -4,12 +4,12 @@
 
 #### [Program stops executing due to error](Ruby-program-stops-executing-due-to-error)
 
-- [unexpected end-of-input, expecting keyword_end](Ruby-error:-unexpected-end-of-input,-expecting-keyword_end)
-- [undefined local variable or method](Ruby-error:-undefined-local-variable-or-method)
-- [undefined method for nil:NilClass](Ruby-error:-undefined-method-for-nil:NilClass)
+* [unexpected end-of-input, expecting keyword_end](Ruby-error:-unexpected-end-of-input,-expecting-keyword_end)
+* [undefined local variable or method](Ruby-error:-undefined-local-variable-or-method)
+* [undefined method for nil:NilClass](Ruby-error:-undefined-method-for-nil:NilClass)
 
 #### [Program runs with unexpected results](Ruby-program-runs-with-unexpected-results)
-- [Follow the flow](Following-the-flow-of-a-ruby-program)
+* [Follow the flow](Following-the-flow-of-a-ruby-program)
 
 ## [Rails Issues](Rails-Issues)
 
