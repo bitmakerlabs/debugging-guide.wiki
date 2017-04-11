@@ -10,9 +10,9 @@ or
 
 #### then does your program ...
 
-#### ... [stop executing due to an error?](Rails program stops executing due to error)
+#### ... [stop executing due to an error?](Rails-program-stops-executing-due-to-error)
 
 or
 
-#### ... [run, but not with the expected result?](Rails program runs with unexpected results)
+#### ... [run, but not with the expected result?](Rails-program-runs-with-unexpected-results)
 
