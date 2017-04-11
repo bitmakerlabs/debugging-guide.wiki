@@ -45,7 +45,9 @@ Run `bundle install` to install missing gems.
 $ bundle install
 ```
 
-## Problem: `An error occured while installing json`
+## Problem: json gem error
+
+If you see:
 
 ```
 Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
