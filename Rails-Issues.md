@@ -8,7 +8,7 @@ or
 
 ### _If this seems like an error specific to Rails, then ..._
 
-#### ... [are you not even able to get to the point where `rails server` runs?](Rails-server-and-setup-issues)
+#### ... [are you not able to get to the point where `rails server` runs?](Rails-server-and-setup-issues)
 
 or
 
