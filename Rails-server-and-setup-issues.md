@@ -13,7 +13,7 @@ Options:
 
 ```
 
-.. then try changing into app folder.
+.. then try changing into your application's folder.
 
 
 ## Problem: missing bundler
