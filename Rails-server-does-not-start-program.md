@@ -26,7 +26,7 @@ cannot load such file -- bundler/setup (LoadError)
 #### Solution
 
 ```
-gem install bundler
+$ gem install bundler
 ```
 
 ### Problem
@@ -39,7 +39,7 @@ Run `bundle install` to install missing gems.
 #### Solution
 
 ```
-bundle install
+$ bundle install
 ```
 
 
