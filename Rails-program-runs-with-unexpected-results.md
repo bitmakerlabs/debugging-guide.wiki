@@ -95,6 +95,16 @@ Match each segment with the PATH:
 - static segments need to match exactly
 - dynamic segments are wildcards, and can match against anything
 
+_note: you can ignore the `(.:format)` portion of the URI Pattern for regular web page requests._
 
+e.g.
 
+```
+http://localhost:3000/products
+```
+matches
+```
+  Prefix Verb   URI Pattern                  Controller#Action
+products GET    /products(.:format)          products#index
+```
 
