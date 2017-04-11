@@ -101,9 +101,9 @@ _note: you can ignore the `(.:format)` portion of the URI Pattern for regular we
 
 ```
 http://localhost:3000/products
-```
+
 matches
-```
+
   Prefix Verb   URI Pattern                  Controller#Action
 products GET    /products(.:format)          products#index
 ```
