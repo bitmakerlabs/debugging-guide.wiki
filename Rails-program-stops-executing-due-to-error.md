@@ -2,6 +2,10 @@ When a rails ruby script stops executing, rails will serve up a web page with de
 
 # How To Fix
 
-## Step 1. Figure out what line in what file the error is happening
+## Step 1. Check to see if we have a specific guide on how to troubleshoot common issues
 
-Let's look at a generic message:
+- [Routing Error: No route matches]()
+- [Routing Error: uninitialized constant]()
+- [Unknown action]()
+- [ActionController::UnknownFormat: missing a template]()
+
