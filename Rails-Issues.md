@@ -14,5 +14,5 @@ or
 
 or
 
-#### ... [run, but not with the expected result?](Rails-program-runs-with-unexpected-results)
+#### ... [run with unexpected results?](Rails-program-runs-with-unexpected-results)
 
