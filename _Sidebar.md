@@ -13,7 +13,7 @@
 
 #### [Program stops executing due to error](Ruby-program-stops-executing-due-to-error)
 * [Follow the flow](Following-the-flow-of-a-ruby-program)
-* [unexpected end-of-input expecting keyword_end](Ruby-error:-unexpected-end-of-input,-expecting-keyword_end)
+* [unexpected end-of-input expecting keyword_end](ruby-error-test)
 
 #### [Program runs with unexpected results](Ruby-program-runs-with-unexpected-results)
 * [Follow the flow](Following-the-flow-of-a-ruby-program)
