@@ -1,4 +1,4 @@
-When it comes to Rails, try to follow the flow of your program. 
+When following the flow of a Rails program, think about the HTTP Request Response Cycle and how Rails processes each request.
 
 #### Most http requests follow this flow:
 
