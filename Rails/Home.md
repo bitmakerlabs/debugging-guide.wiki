@@ -1,3 +1,5 @@
+<!-- --- title: Rails Issues -->
+
 When it comes to Rails, remember that everything in Rails is also Ruby.
 
 ### _If you're seeing a generic Ruby error:_
