@@ -21,4 +21,4 @@
 #### [Program stops executing due to error](Rails-program-stops-executing-due-to-error)
 
 #### [Program runs with unexpected results](Rails-program-runs-with-unexpected-results)
-- [Follow the flow](Following-the-flow-of-a-rails-program)
+* [Follow the flow](Following-the-flow-of-a-rails-program)
