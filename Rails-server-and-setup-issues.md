@@ -17,7 +17,7 @@ Options:
 
 You are not in the app folder. Change into the app folder and try again.
 
-## Problem: `cannot load such file`
+## Problem: missing bundler
 
 If you see:
 
