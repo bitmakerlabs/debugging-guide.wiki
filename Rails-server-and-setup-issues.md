@@ -2,7 +2,7 @@ If your application doesn't start when you type `rails server` on your command l
 
 ## Problem: Not in proper folder
 
-If you see ...
+If you see:
 
 ```
 Usage:
@@ -18,19 +18,20 @@ Options:
 
 ## Problem: missing bundler
 
-If you see ...
+If you see:
 
 ```
 cannot load such file -- bundler/setup (LoadError)
 ```
 
-... then try installing bundler ...
+... then try installing bundler:
 
 ```
 $ gem install bundler
 ```
 
 ## Problem: missing gems
+
 If you see:
 
 ```
@@ -38,7 +39,7 @@ Could not find <gem name> in any of the sources
 Run `bundle install` to install missing gems.
 ```
 
-#### Solution: install necessary gems
+... then install necessary gems:
 
 ```
 $ bundle install
@@ -55,9 +56,7 @@ An error occurred while installing json (1.8.3), and Bundler cannot continue.
 Make sure that `gem install json -v '1.8.3'` succeeds before bundling.
 ```
 
-#### Solution: Switch to a ruby 2.3 version
-
-Try using a ruby 2.3.X version.
+... then switch to a ruby 2.3.X version:
 
 First check to see if you have a 2.3.X version installed:
 
@@ -65,9 +64,7 @@ First check to see if you have a 2.3.X version installed:
 rbenv versions
 ```
 
-Will list out the versions of ruby you currently have installed. 
-
-You'll see a list like so:
+You'll see a list of rubies currently installed:
 
 ```
   system
@@ -76,7 +73,7 @@ You'll see a list like so:
   2.4.1
 ```
 
-If you see 2.3.1 or 2.3.3 in the list, then skip this installation step, otherwise install 2.3.3:
+If you see 2.3.1 or 2.3.3 in the list, then skip this installation step. If not, install 2.3.3:
 
 ```
 rbenv install 2.3.3
