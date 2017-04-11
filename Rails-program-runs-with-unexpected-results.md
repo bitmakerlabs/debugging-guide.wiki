@@ -67,14 +67,14 @@ on the command line.
 You should see something like this:
 
 ```
-         Prefix Verb   URI Pattern                   Controller#Action
-productss_index GET    /productss(.:format)          productss#index
-                POST   /productss(.:format)          productss#create
-  new_productss GET    /productss/new(.:format)      productss#new
- edit_productss GET    /productss/:id/edit(.:format) productss#edit
-      productss GET    /productss/:id(.:format)      productss#show
-                PATCH  /productss/:id(.:format)      productss#update
-                PUT    /productss/:id(.:format)      productss#update
-                DELETE /productss/:id(.:format)      productss#destroy
+      Prefix Verb   URI Pattern                  Controller#Action
+    products GET    /products(.:format)          products#index
+             POST   /products(.:format)          products#create
+ new_product GET    /products/new(.:format)      products#new
+edit_product GET    /products/:id/edit(.:format) products#edit
+     product GET    /products/:id(.:format)      products#show
+             PATCH  /products/:id(.:format)      products#update
+             PUT    /products/:id(.:format)      products#update
+             DELETE /products/:id(.:format)      products#destroy
 ```
 
