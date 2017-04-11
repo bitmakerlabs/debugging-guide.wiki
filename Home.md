@@ -8,6 +8,7 @@ Let's get started ...
 
 ### CSS / HTML (coming soon)
 ### [Ruby](/bitmakerlabs/debugging-guide/wiki/Ruby-Issues)
+### [zookeeper](/zookeeper)
 ### Rails (coming soon)
 ### JavaScript (coming soon)
 ### Git (coming soon)
