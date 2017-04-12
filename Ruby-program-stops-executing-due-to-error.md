@@ -31,9 +31,9 @@ This message is telling you:
 
 Now that you know where the error is happening, if your error is one of the following, you can find further instructions on how to fix this error.
 
-- [unexpected end-of-input, expecting keyword_end](Ruby-error:-unexpected-end-of-input,-expecting-keyword_end)
-- [undefined local variable or method](Ruby-error:-undefined-local-variable-or-method)
-- [undefined method for nil:NilClass](Ruby-error:-undefined-method-for-nil:NilClass)
+- [unexpected end-of-input, expecting keyword_end](/bitmakerlabs/debugging-guide/wiki/Ruby-error:-unexpected-end-of-input,-expecting-keyword_end)
+- [undefined local variable or method](/bitmakerlabs/debugging-guide/wiki/Ruby-error:-undefined-local-variable-or-method)
+- [undefined method for nil:NilClass](/bitmakerlabs/debugging-guide/wiki/Ruby-error:-undefined-method-for-nil:NilClass)
 
 If your error isn't in the above list and you'd like more practice reading error messages, try this bonus-assignment [Reading error messages](/bitmakerlabs/error-messages), otherwise, proceed to the next step.
 
