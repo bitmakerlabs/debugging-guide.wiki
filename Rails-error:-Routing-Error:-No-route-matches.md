@@ -19,7 +19,7 @@ When a **routing error** is raised, rails will also show you your routes on the 
 Routes match in priority from top to bottom
 
 | Helper            | HTTP Verb   | Path                         | Controller#Action |
-|                   |             |                              |                   |
+|           -        |          -   |      -                        |       -            |
 | products_path     | GET         | /products(.:format)          | products#index    |
 |                   | POST        | /products(.:format)          | products#create   |
 | new_product_path  | GET         | /products/new(.:format)      | products#new      |
