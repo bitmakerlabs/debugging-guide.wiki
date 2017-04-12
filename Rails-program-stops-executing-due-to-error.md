@@ -24,4 +24,4 @@ If your error isn't listed above, proceed to the next step.
 
 ## Step 2. Identify where the error is occurring
 
-We still need to write content for troubleshooting errors not listed above in rails, but for now, try using the [Ruby troubleshooting guide](Ruby-program-stops-executing-due-to-error).
+We still need to write content for troubleshooting rails errors (that are not listed above), but until that is available, try using the [Ruby troubleshooting guide](Ruby-program-stops-executing-due-to-error).
