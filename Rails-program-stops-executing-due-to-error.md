@@ -8,7 +8,7 @@ First check to see if we have a specific guide on troubleshooting common errors:
 
 ### Available Guides
 
-#### [Routing Error: No route matches](Rails-error:-Routing-Error:-No-route-matches)
+- [Routing Error: No route matches](Rails-error:-Routing-Error:-No-route-matches)
 
 ### Guides That Still Need to be Written
 
