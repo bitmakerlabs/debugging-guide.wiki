@@ -1,4 +1,4 @@
-If your program stops executing due to an error, you're in luck! These types of errors are much easier to fix than when your [program runs with unexpected results](/bitmakerlabs/debugging-guide/wiki/Ruby-program-runs,-but-with-unexpected-results). 
+If your program stops executing due to an error, you're in luck! These types of errors are much easier to fix than when your [program runs with unexpected results](Ruby-program-runs,-but-with-unexpected-results).
 
 When your program raises an error, there's a good chance the error is telling you what the issue is and where the offending line is. Though I admit, it can sometimes be difficult to decipher the message.
 
@@ -9,7 +9,7 @@ When your program raises an error, there's a good chance the error is telling yo
 Let's look at a generic message:
 
 ```bash
-/path/to/my_program.rb:30:in `my_method_3': <error message> 
+/path/to/my_program.rb:30:in `my_method_3': <error message>
    for #<MyProgram:0x007fd229275440> (ErrorClass)
    from my_program.rb:10:in `my_method_2'
 	from my_program.rb:3:in `new'
@@ -27,13 +27,13 @@ This message is telling you:
     - line 10 called `my_method_3` on line 20
 - the error is happening on line 30
 
-## Step 2. Decipher the Message
+## Step 2. Decipher the error message
 
 Now that you know where the error is happening, if your error is one of the following, you can find further instructions on how to fix this error.
 
-- [unexpected end-of-input, expecting keyword_end](/bitmakerlabs/debugging-guide/wiki/Ruby-error:-unexpected-end-of-input,-expecting-keyword_end)
-- [undefined local variable or method](/bitmakerlabs/debugging-guide/wiki/Ruby-error:-undefined-local-variable-or-method)
-- [undefined method for nil:NilClass](/bitmakerlabs/debugging-guide/wiki/Ruby-error:-undefined-method-for-nil:NilClass)
+- [unexpected end-of-input, expecting keyword_end](Ruby-error:-unexpected-end-of-input,-expecting-keyword_end)
+- [undefined local variable or method](Ruby-error:-undefined-local-variable-or-method)
+- [undefined method for nil:NilClass](Ruby-error:-undefined-method-for-nil:NilClass)
 
 If your error isn't in the above list and you'd like more practice reading error messages, try this bonus-assignment [Reading error messages](/bitmakerlabs/error-messages), otherwise, proceed to the next step.
 

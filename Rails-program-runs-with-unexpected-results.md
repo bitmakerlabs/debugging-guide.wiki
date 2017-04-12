@@ -1,6 +1,6 @@
 Use the following techniques to try to solve the issue:
 
-- [follow the flow of your program's execution](Following-the-flow-of-a-rails-program)
+- [follow the flow of your program's execution](rails:-following-the-program-flow)
 - check your log
 - use `pry` or `byebug`
 - use `rails console`

@@ -2,11 +2,16 @@ When a rails ruby script stops executing, rails will serve up a web page with de
 
 # How To Fix
 
-## Step 1. Check to see if we have a specific guide on how to troubleshoot common issues
+## Step 1. Decipher the error message
 
-**NOTE: These guides aren't ready yet:**
+First check to see if we have a specific guide on troubleshooting common errors:
 
-- [Routing Error: No route matches](guide-not-ready)
+### Available Guides
+
+- [Routing Error: No route matches](rails routing error: no route matches)
+
+### Guides That Still Need to be Written
+
 - [Routing Error: uninitialized constant](guide-not-ready)
 - [Unknown action](guide-not-ready)
 - [ActionController::UnknownFormat: missing a template](guide-not-ready)
@@ -14,3 +19,9 @@ When a rails ruby script stops executing, rails will serve up a web page with de
 - [NameError: uninitialized constant](guide-not-ready)
 - [NameError: undefined local variable or method](guide-not-ready)
 - [ActiveRecord::PendingMigrationError](guide-not-ready)
+
+If your error isn't listed above, proceed to the next step.
+
+## Step 2. Identify where the error is occuring
+
+This content still needs to be written.
