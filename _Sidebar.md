@@ -18,6 +18,7 @@
 #### [Program stops executing due to error](Rails-program-stops-executing-due-to-error)
 
 - [Routing Error: No route matches](/bitmakerlabs/debugging-guide/wiki/Rails-error:-Routing-Error:-No-route-matches)
+- [Routing Error: uninitialized constant](/bitmakerlabs/debugging-guide/wiki/Rails-error:-Routing-Error:-uninitialized-constant)
 
 #### [Program runs with unexpected results](Rails-program-runs-with-unexpected-results)
 - [Follow the flow](Following-the-flow-of-a-rails-program)
