@@ -9,10 +9,10 @@ First check to see if we have a specific guide on troubleshooting common errors:
 ### Available Guides
 
 - [Routing Error: No route matches](/bitmakerlabs/debugging-guide/wiki/Rails-error:-Routing-Error:-No-route-matches)
+- [Routing Error: uninitialized constant](/bitmakerlabs/debugging-guide/wiki/Rails-error:-Routing-Error:-No-route-matches)
 
-### Guides That Still Need to be Written
+### Guides that still need to be written
 
-- [Routing Error: uninitialized constant](guide-not-ready)
 - [Unknown action](guide-not-ready)
 - [ActionController::UnknownFormat: missing a template](guide-not-ready)
 - [NoMethodError: undefined method `<method_name>' for nil:NilClass](guide-not-ready)
