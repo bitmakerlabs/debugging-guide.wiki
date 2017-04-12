@@ -16,7 +16,7 @@ First check to see if we have a specific guide on troubleshooting common errors:
 - [Unknown action](/bitmakerlabs/debugging-guide/wiki/Rails-error:-Unknown-action)
 - [ActionController::UnknownFormat: missing a template](/bitmakerlabs/debugging-guide/wiki/Rails-error:-ActionController::UnknownFormat:-missing-a-template)
 - [NoMethodError: undefined method `<method_name>' for nil:NilClass](/bitmakerlabs/debugging-guide/wiki/Rails-error:-NoMethodError:-undefined-method-for-nil:NilClass)
-- [NameError: uninitialized constant](/bitmakerlabs/debugging-guide/wiki/Rails-error:-NameError:-undefined-local-variable-or-method)
+- [NameError: uninitialized constant](/bitmakerlabs/debugging-guide/wiki/Rails-error:-NameError:-uninitialized-constant)
 - [NameError: undefined local variable or method](/bitmakerlabs/debugging-guide/wiki/Rails-error:-NameError:-undefined-local-variable-or-method)
 - [ActiveRecord::PendingMigrationError](/bitmakerlabs/debugging-guide/wiki/Rails-error:-ActiveRecord::PendingMigrationError)
 
