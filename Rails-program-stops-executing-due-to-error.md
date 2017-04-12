@@ -9,7 +9,7 @@ First check to see if we have a specific guide on troubleshooting common errors:
 ### Available Guides:
 
 - [Routing Error: No route matches](/bitmakerlabs/debugging-guide/wiki/Rails-error:-Routing-Error:-No-route-matches)
-- [Routing Error: uninitialized constant](/bitmakerlabs/debugging-guide/wiki/Rails-error:-Routing-Error:-No-route-matches)
+- [Routing Error: uninitialized constant](/bitmakerlabs/debugging-guide/wiki/Rails-error:-Routing-Error:-uninitialized-constant)
 
 ### Guides that still need to be written:
 
