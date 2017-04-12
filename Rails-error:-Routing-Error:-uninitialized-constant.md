@@ -1,21 +1,19 @@
-This doc still needs to be written.
-
-<!--
 If your error looks like ...
 
 ```
-[fill in]
+Routing Error
+uninitialized constant ProductsController
 ```
-... then [fill in]
+... then rails can't find the controller being routed to.
 
 # How To Fix
 
-## Step 1: [fill in]
+## Step 1. Create a controller
 
-[fill in]
+Check your `app/controllers` folder. If you don't see a file for your controller, then use the rails generator to create a controller. For example, from your command line:
 
-## Step 2: [fill in]
+```
+rails generate controller products
+```
 
-[fill in]
--->
-
+Replace `products` with the controller you desire. Note that you likely need to ensure that your controller name is pluralized.
