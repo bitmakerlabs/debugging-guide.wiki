@@ -22,6 +22,6 @@ First check to see if we have a specific guide on troubleshooting common errors:
 
 If your error isn't listed above, proceed to the next step.
 
-## Step 2. Identify where the error is occuring
+## Step 2. Identify where the error is occurring
 
-This content still needs to be written.
+We still need to write content for troubleshooting errors not listed above in rails, but for now, try using the [Ruby troubleshooting guide](Ruby-program-stops-executing-due-to-error).
