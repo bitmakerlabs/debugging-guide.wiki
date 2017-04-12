@@ -6,12 +6,12 @@ When a rails ruby script stops executing, rails will serve up a web page with de
 
 First check to see if we have a specific guide on troubleshooting common errors:
 
-### Available Guides
+### Available Guides:
 
 - [Routing Error: No route matches](/bitmakerlabs/debugging-guide/wiki/Rails-error:-Routing-Error:-No-route-matches)
 - [Routing Error: uninitialized constant](/bitmakerlabs/debugging-guide/wiki/Rails-error:-Routing-Error:-No-route-matches)
 
-### Guides that still need to be written
+### Guides that still need to be written:
 
 - [Unknown action](guide-not-ready)
 - [ActionController::UnknownFormat: missing a template](guide-not-ready)
