@@ -15,39 +15,39 @@ $ gem install gollum
 ```
 
 3. You'll find that only **commited** changes show up in your browser. In order to always see your edits as you make them, setup Gollum Guard with Livereload:
-<br><br>
+
 ```
 $ gem install guard guard-livereload
 ```
-<br><br>
+
 And install the [livereload extension](https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei).
-<br><br>
-- Open a terminal, change into the wiki folder, and run gollum:
-<br><br>
+
+4. Open a terminal, change into the wiki folder, and run gollum:
+
 ```
 $ gollum
 ```
-<br><br>
-- Open a second terminal, change into the wiki folder, and run guard:
-<br><br>
+
+5. Open a second terminal, change into the wiki folder, and run guard:
+
 ```
 $ guard
 ```
-<br><br>
-- With both `gollum` and `guard` running, click the livereload icon extension to activate it. You should see the little dot in the centre of the icon fill in. Now when you make a change, guard will commit the change and reload your browser.
-<br><br>
-- You'll notice that gollum locally doesn't look exactly like gollum on github. This is okay. One thing you may want to do is disable the sidebar while you're working on it. To do this, just rename it:
-<br><br>
+
+6. With both `gollum` and `guard` running, click the livereload icon extension to activate it. You should see the little dot in the centre of the icon fill in. Now when you make a change, guard will commit the change and reload your browser.
+
+7. You'll notice that gollum locally doesn't look exactly like gollum on github. This is okay. One thing you may want to do is disable the sidebar while you're working on it. To do this, just rename it:
+
 ```
 $ mv _Sidebar.md temp_Sidebar.md
 ```
-<br><br>
+
 When you're finsihed working, make sure you rename the sidebar back to the usually name:
-<br><br>
+
 ```
 $ mv temp_Sidebar.md _Sidebar.md
 ```
-<br><br>
+
 
 ## Tips
 
