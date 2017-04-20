@@ -42,7 +42,7 @@ $ guard
 $ mv _Sidebar.md temp_Sidebar.md
 ```
 
-When you're finsihed working, make sure you rename the sidebar back to the usually name:
+8. When you're finsihed working, make sure you rename the sidebar back to the usually name:
 
 ```
 $ mv temp_Sidebar.md _Sidebar.md
