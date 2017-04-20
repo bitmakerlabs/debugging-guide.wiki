@@ -8,7 +8,7 @@ Here's a few suggestions:
 $ git clone git@github.com:bitmakerlabs/debugging-guide.wiki.git
 ```
 <br><br>
-- install the gollum gem:
+1. install the gollum gem:
 <br><br>
 ```
 $ gem install gollum
