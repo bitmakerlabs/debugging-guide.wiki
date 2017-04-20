@@ -3,18 +3,18 @@ If you'd like to do some serious work on this guide, you may find it easier to w
 Here's a few suggestions:
 
 1. Clone the debugging guide wiki repo to your local dev computer:
-<br><br>
+
 ```
 $ git clone git@github.com:bitmakerlabs/debugging-guide.wiki.git
 ```
-<br><br>
-1. install the gollum gem:
-<br><br>
+
+2. install the gollum gem:
+
 ```
 $ gem install gollum
 ```
-<br><br>
-- You'll find that only **commited** changes show up in your browser. In order to always see your edits as you make them, setup Gollum Guard with Livereload:
+
+3. You'll find that only **commited** changes show up in your browser. In order to always see your edits as you make them, setup Gollum Guard with Livereload:
 <br><br>
 ```
 $ gem install guard guard-livereload
