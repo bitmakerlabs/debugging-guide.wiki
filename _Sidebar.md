@@ -1,6 +1,6 @@
 # [Bitmaker Guide To Fixing Bugs](Bitmaker-Guide-To-Fixing-Bugs)
 
-#### (About)
+#### [About](About)
 
 ## [Ruby Issues](Ruby-Issues)
 
