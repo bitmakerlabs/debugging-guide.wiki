@@ -2,7 +2,7 @@ In a way, a program is simply a series of steps that continually transforms stat
 
 Use the following techniques to try to solve the issue:
 
-- [follow the flow of your program's execution](ruby:-following-the-program-flow)
+- [follow the flow of your program's execution](/bitmakerlabs/debugging-guide/wiki/Ruby:-following-the-program-flow)
 - think about the scope of any variables you're working with (local, instance, class, global)
 - think about methods you are calling, and what (if any), arguments you're providing those methods
 - think about the results methods are returning
