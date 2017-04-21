@@ -1,5 +1,7 @@
 # [Bitmaker Guide To Fixing Bugs](Bitmaker-Guide-To-Fixing-Bugs)
 
+#### [About]
+
 ## [Ruby Issues](Ruby-Issues)
 
 #### [Program stops executing due to error](Ruby-program-stops-executing-due-to-error)
