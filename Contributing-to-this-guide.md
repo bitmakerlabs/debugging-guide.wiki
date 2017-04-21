@@ -70,7 +70,7 @@ If you add a new page or change a page's heading, update the side menu:
 
 ## Links
 
-The wiki forms the editor 
+When linking to the guide, try to use just the page heading (i.e. `your-page-heading`)  (i.e. not full paths), however, if the heading (which the link will be derived from) has a colon in it, you may need to use the full path (i.e. `/bitmakerlabs/debugging-guide/wiki/your-page-heading`).
 
 ## Directories
 
