@@ -50,7 +50,7 @@ $ mv temp_Sidebar.md _Sidebar.md
 
 10. Test
 
-Ensure you test any changes on the actual wiki after push them from your development computer to github. There are many idiosynchronicities between the two.
+Ensure you test any changes on the actual wiki after push them from your development computer to github. There are many idiosyncrasies between how both gollum and the github wiki work.
 
 ## Starting Menu
 
