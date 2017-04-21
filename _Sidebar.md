@@ -9,7 +9,7 @@
 - [undefined method for nil:NilClass](/bitmakerlabs/debugging-guide/wiki/Ruby-error:-undefined-method-for-nil:NilClass)
 
 #### [Program runs with unexpected results](Ruby-program-runs-with-unexpected-results)
-- [Follow the flow](Ruby:-Following-the-program-flow)
+- [Follow the flow](/bitmakerlabs/debugging-guide/wiki/Ruby:-Following-the-program-flow)
 
 ## [Rails Issues](Rails-Issues)
 
