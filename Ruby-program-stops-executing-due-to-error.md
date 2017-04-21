@@ -1,4 +1,4 @@
-If your program stops executing due to an error, you're in luck! These types of errors are much easier to fix than when your [program runs with unexpected results](Ruby-program-runs,-but-with-unexpected-results).
+If your program stops executing due to an error, you're in luck! These types of errors are much easier to fix than when your [program runs with unexpected results](Ruby-program-runs-with-unexpected-results).
 
 When your program raises an error, there's a good chance the error is telling you what the issue is and where the offending line is. Though I admit, it can sometimes be difficult to decipher the message.
 
