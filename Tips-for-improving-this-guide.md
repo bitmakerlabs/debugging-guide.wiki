@@ -1,6 +1,6 @@
-If you'd like to do some serious work on this guide, you may find it easier to work on your computer with a nice markdown editor.
+If you'd like to do some serious work on this guide, you may find it easier to work on your computer with a nice markdown editor. I've personally found [MacDown](https://macdown.uranusjr.com/) to work well on the Mac. 
 
-Here's a few suggestions:
+## Local Dev Setup
 
 1. Clone the debugging guide wiki repo to your local dev computer:
 
@@ -14,7 +14,7 @@ $ git clone git@github.com:bitmakerlabs/debugging-guide.wiki.git
 $ gem install gollum
 ```
 
-3. You'll find that only **commited** changes show up in your browser. In order to always see your edits as you make them, setup Gollum Guard:
+3. You'll find that only **committed** changes show up in your browser. In order to always see your edits as you make them, setup Gollum Guard:
 
 ```
 $ gem install guard guard-livereload
@@ -42,20 +42,17 @@ $ guard
 $ mv _Sidebar.md temp_Sidebar.md
 ```
 
-9. When you're finsihed working, make sure you rename the sidebar back to the usually name:
+9. When you're finished working, make sure you rename the sidebar back to the usually name:
 
 ```
 $ mv temp_Sidebar.md _Sidebar.md
 ```
 
+10. Test
 
-## Tips
+Ensure you test any changes on the actual wiki after push them from your development computer to github. There are many idiosynchronicities between the two.
 
-#### Directories
-
-I haven't been able to get directories working nicely with the Github wiki. Gollum supports this, but the Github wiki doesn't seem to (at least easily).
-
-#### Starting Menu
+## Starting Menu
 
 If you update the starting menu, it needs to be updated in three places:
 
@@ -63,3 +60,16 @@ If you update the starting menu, it needs to be updated in three places:
 - [https://github.com/bitmakerlabs/debugging-guide/wiki]()
 - [https://github.com/bitmakerlabs/debugging-guide/wiki/Bitmaker-Guide-To-Fixing-Bugs]()
 
+## Side Menu
+
+If you add a new page or change a page's heading, update the side menu:
+
+- [https://github.com/bitmakerlabs/debugging-guide/wiki/_Sidebar/_edit]()
+
+## Links
+
+The wiki forms the editor 
+
+## Directories
+
+I haven't been able to get directories working nicely with the Github wiki. Gollum supports this, but the Github wiki doesn't seem to (at least easily).
