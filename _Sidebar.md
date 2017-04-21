@@ -2,7 +2,7 @@
 
 #### [About](About)
 
-## [Ruby Issues](Ruby-Issues)
+# [Ruby Issues](Ruby-Issues)
 
 #### [Program stops executing due to error](Ruby-program-stops-executing-due-to-error)
 
@@ -13,7 +13,7 @@
 #### [Program runs with unexpected results](Ruby-program-runs-with-unexpected-results)
 - [Follow the flow](/bitmakerlabs/debugging-guide/wiki/Ruby:-Following-the-program-flow)
 
-## [Rails Issues](Rails-Issues)
+# [Rails Issues](Rails-Issues)
 
 #### [Server setup and starting issues](Rails-server-setup-and-starting-issues)
 
