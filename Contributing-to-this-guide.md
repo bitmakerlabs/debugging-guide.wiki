@@ -22,7 +22,7 @@ $ gem install gollum
 $ gem install guard guard-livereload
 ```
 
-4. And install the [livereload extension](https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei).
+4. Install the [livereload extension](https://chrome.google.com/webstore/detail/livereload/jnihajbhpnppcggbcgedagnkighmdlei).
 
 5. Open a terminal, change into the wiki folder, and run gollum:
 
