@@ -1,6 +1,8 @@
-If you'd like to do some serious work on this guide, you may find it easier to work on your computer with a nice markdown editor. I've personally found [MacDown](https://macdown.uranusjr.com/) to work well on the Mac. 
+Anyone can update this guide as needed. Feel free to make live changes on this wiki, or for more substantial contributions, read on ...
 
 ## Local Dev Setup
+
+If you'd like to do some serious work on this guide, you may find it easier to work on your computer with a nice markdown editor. I've personally found [MacDown](https://macdown.uranusjr.com/) to work well on the Mac. 
 
 1. Clone the debugging guide wiki repo to your local dev computer:
 
